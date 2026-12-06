@@ -295,6 +295,38 @@
 
         .btn-secondary:hover { color: var(--soft-black); }
 
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            background: transparent;
+            color: var(--soft-black);
+            padding: calc(1rem - 1px) 1.75rem;
+            border: 1px solid var(--taupe);
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+        }
+
+        .btn-whatsapp svg { color: var(--deep-taupe); transition: color 0.3s; }
+
+        .btn-whatsapp:hover {
+            border-color: var(--soft-black);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp:hover svg { color: var(--soft-black); }
+
+        .whatsapp-note {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-top: 1rem;
+            max-width: 460px;
+        }
+
         .hero-image {
             position: relative;
             display: flex;
@@ -918,6 +950,20 @@
             font-size: 1rem;
         }
 
+        .cta-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-section .btn-whatsapp {
+            padding: calc(1.1rem - 1px) 2.25rem;
+            font-size: 1rem;
+        }
+
+        .cta-section .whatsapp-note { margin: 1.25rem auto 0; }
+
         .cta-contact {
             margin-top: 2rem;
             color: var(--text-light);
@@ -1118,8 +1164,13 @@
                         Erstgespräch vereinbaren
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>
+                    <a href="https://wa.me/4915253987859?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20gern%20ein%20Erstgespr%C3%A4ch%20vereinbaren.%20Mein%20Name%3A%20" class="btn-whatsapp" target="_blank" rel="noopener">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.5 9.5 0 0 1-4.84-1.33l-.35-.2-3.6.94.96-3.5-.23-.36a9.46 9.46 0 0 1-1.45-5.05c0-5.24 4.27-9.5 9.52-9.5 2.54 0 4.93.99 6.72 2.79a9.43 9.43 0 0 1 2.78 6.72c0 5.24-4.27 9.5-9.5 9.5zm8.08-17.58A11.35 11.35 0 0 0 12.04.5C5.7.5.53 5.66.53 12c0 2.03.53 4.01 1.54 5.75L.44 23.5l5.9-1.55a11.4 11.4 0 0 0 5.7 1.45h.01c6.34 0 11.5-5.16 11.5-11.5 0-3.07-1.2-5.96-3.37-8.13z"/></svg>
+                        Per WhatsApp schreiben
+                    </a>
                     <a href="#leistungen" class="btn-secondary">Mehr erfahren ↓</a>
                 </div>
+                <p class="whatsapp-note">Wir rufen Sie zeitnah zurück. Bitte senden Sie uns über WhatsApp keine Gesundheitsdaten oder Befunde.</p>
             </div>
             <div class="hero-image">
                 <div class="hero-image-wrapper">
@@ -1257,7 +1308,7 @@
                 <div class="process-step fade-up">
                     <div class="step-num">01</div>
                     <h3>Kontakt aufnehmen</h3>
-                    <p>Schreiben Sie uns eine E-Mail. Wir melden uns zeitnah bei Ihnen und vereinbaren einen Termin für Ihr Erstgespräch.</p>
+                    <p>Schreiben Sie uns eine E-Mail oder eine <a href="https://wa.me/4915253987859?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20gern%20ein%20Erstgespr%C3%A4ch%20vereinbaren.%20Mein%20Name%3A%20" target="_blank" rel="noopener" style="color:var(--soft-black);text-decoration:underline;">WhatsApp-Nachricht</a>. Wir melden uns zeitnah bei Ihnen und vereinbaren einen Termin für Ihr Erstgespräch.</p>
                 </div>
                 <div class="process-step fade-up">
                     <div class="step-num">02</div>
@@ -1410,10 +1461,17 @@
             <span class="section-label fade-up">Jetzt starten</span>
             <h2 class="section-title fade-up">Bereit für den ersten Schritt?</h2>
             <p class="section-subtitle fade-up">Vereinbaren Sie Ihr Erstgespräch – unverbindlich und vertraulich.</p>
-            <a href="mailto:info@praxislenahein.de" class="btn-primary fade-up">
-                Erstgespräch vereinbaren
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
+            <div class="cta-actions fade-up">
+                <a href="mailto:info@praxislenahein.de" class="btn-primary">
+                    Erstgespräch vereinbaren
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://wa.me/4915253987859?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20gern%20ein%20Erstgespr%C3%A4ch%20vereinbaren.%20Mein%20Name%3A%20" class="btn-whatsapp" target="_blank" rel="noopener">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.5 9.5 0 0 1-4.84-1.33l-.35-.2-3.6.94.96-3.5-.23-.36a9.46 9.46 0 0 1-1.45-5.05c0-5.24 4.27-9.5 9.52-9.5 2.54 0 4.93.99 6.72 2.79a9.43 9.43 0 0 1 2.78 6.72c0 5.24-4.27 9.5-9.5 9.5zm8.08-17.58A11.35 11.35 0 0 0 12.04.5C5.7.5.53 5.66.53 12c0 2.03.53 4.01 1.54 5.75L.44 23.5l5.9-1.55a11.4 11.4 0 0 0 5.7 1.45h.01c6.34 0 11.5-5.16 11.5-11.5 0-3.07-1.2-5.96-3.37-8.13z"/></svg>
+                    Per WhatsApp schreiben
+                </a>
+            </div>
+            <p class="whatsapp-note fade-up">Wir rufen Sie zeitnah zurück. Bitte senden Sie uns über WhatsApp keine Gesundheitsdaten oder Befunde.</p>
             <p class="cta-contact fade-up">
                 Oder direkt per E-Mail: <a href="mailto:info@praxislenahein.de">info@praxislenahein.de</a>
             </p>
@@ -1442,6 +1500,7 @@
                 <h4>Kontakt</h4>
                 <p>
                     <a href="mailto:info@praxislenahein.de">info@praxislenahein.de</a><br>
+                    <a href="https://wa.me/4915253987859?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20gern%20ein%20Erstgespr%C3%A4ch%20vereinbaren.%20Mein%20Name%3A%20" target="_blank" rel="noopener">Per WhatsApp schreiben</a><br>
                     <span style="font-size:0.82rem;opacity:0.7;">Privatpraxis nach GOÄ</span>
                 </p>
             </div>
