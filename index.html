@@ -831,6 +831,57 @@
             .team-card:last-child:nth-child(odd) { width: 100%; }
         }
 
+        /* ── Stimmen meiner Patientinnen ── */
+        .stimmen { background: var(--warm-white); }
+        .stimmen-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+            align-items: start;
+        }
+        .stimme {
+            background: white;
+            border-radius: 20px;
+            padding: 2.25rem 2rem 1.75rem;
+            position: relative;
+        }
+        .stimme::before {
+            content: "\201C";
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4.5rem;
+            line-height: 1;
+            color: var(--taupe);
+            position: absolute;
+            top: 0.9rem;
+            left: 1.6rem;
+        }
+        .stimme blockquote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.22rem;
+            line-height: 1.55;
+            color: var(--soft-black);
+            margin: 1.6rem 0 1.25rem;
+            font-style: italic;
+        }
+        .stimme cite {
+            font-style: normal;
+            font-size: 0.75rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--deep-taupe);
+            font-weight: 600;
+        }
+        .stimmen-hinweis {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-align: center;
+        }
+        @media (max-width: 900px) {
+            .stimmen-grid { grid-template-columns: 1fr; }
+        }
+
         /* ── Aktuelles ── */
         .aktuelles { background: var(--cream); }
 
@@ -1132,6 +1183,7 @@
                 <a href="#team">Team</a>
                 <a href="#ablauf">Ablauf</a>
                 <a href="#aktuelles">Aktuelles</a>
+                <a href="#stimmen">Erfahrungen</a>
                 <a href="#kontakt" class="nav-cta">Termin anfragen</a>
             </div>
             <button class="hamburger" onclick="toggleMenu()" aria-label="Menü">
@@ -1149,6 +1201,7 @@
         <a href="#team" onclick="toggleMenu()">Team</a>
         <a href="#ablauf" onclick="toggleMenu()">Ablauf</a>
         <a href="#aktuelles" onclick="toggleMenu()">Aktuelles</a>
+        <a href="#stimmen" onclick="toggleMenu()">Erfahrungen</a>
         <a href="#kontakt" onclick="toggleMenu()">Termin anfragen</a>
     </div>
 
@@ -1452,6 +1505,29 @@
                 </div>
 
             </div>
+        </div>
+    </section>
+
+    <!-- Stimmen meiner Patientinnen -->
+    <section class="stimmen" id="stimmen">
+        <div class="section-inner">
+            <span class="section-label fade-up">Erfahrungen</span>
+            <h2 class="section-title fade-up">Stimmen meiner Patientinnen</h2>
+            <div class="stimmen-grid">
+                <figure class="stimme fade-up">
+                    <blockquote>Ich war mit der Betreuung in Ihrer Praxis sehr zufrieden und habe mich gut beraten gefühlt. Sehr zu empfehlen, wenn man eine Abnehmreise antritt.</blockquote>
+                    <cite>Patientin</cite>
+                </figure>
+                <figure class="stimme fade-up">
+                    <blockquote>Ich habe langsam an Gewicht zugenommen, obwohl ich nicht übermäßig esse. Lena Hein hat mich hervorragend unterstützt und den Kontakt zu einer Ernährungsberaterin sowie zu einem Personal Trainer hergestellt. Ich ernähre mich bewusster, fühle mich wieder wohl in meiner Kleidung und laufe sogar besser als zuvor. Mit ihrer Kompetenz, Erfahrung und ihrer freundlichen Art hilft sie dabei, den richtigen Weg zu finden.</blockquote>
+                    <cite>Patientin, 47 Jahre</cite>
+                </figure>
+                <figure class="stimme fade-up">
+                    <blockquote>Frau Hein hat mich nun seit fast einem Jahr auf meinem Weg zu einem gesünderen Körper begleitet und mir bei unseren regelmäßigen Gesprächen mit vielen Impulsen, Tipps und interessierten Nachfragen zur Seite gestanden. Ich habe sie als sehr engagierte und vor allem empathische Ärztin erlebt, die jederzeit ansprechbar war für meine Fragen und Sorgen.</blockquote>
+                    <cite>Patientin</cite>
+                </figure>
+            </div>
+            <p class="stimmen-hinweis">Rückmeldungen von Patientinnen, die uns persönlich erreicht haben. Veröffentlicht mit ihrer Einwilligung, teilweise gekürzt.</p>
         </div>
     </section>
 
