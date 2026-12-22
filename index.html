@@ -882,6 +882,45 @@
             .stimmen-grid { grid-template-columns: 1fr; }
         }
 
+        /* ── FAQ ── */
+        .faq { background: var(--cream); }
+        .faq-list { max-width: 820px; margin: 3rem auto 0; }
+        .faq-item {
+            background: white;
+            border-radius: 16px;
+            margin-bottom: 0.9rem;
+            overflow: hidden;
+        }
+        .faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 1.35rem 3.5rem 1.35rem 1.75rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            color: var(--soft-black);
+            position: relative;
+        }
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item summary::after {
+            content: "+";
+            position: absolute;
+            right: 1.6rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            font-size: 1.5rem;
+            color: var(--deep-taupe);
+            transition: transform 0.3s ease;
+        }
+        .faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+        .faq-item p {
+            padding: 0 1.75rem 1.5rem;
+            color: var(--text);
+            line-height: 1.75;
+        }
+        .faq-item p a { color: var(--soft-black); border-bottom: 1px solid var(--taupe); text-decoration: none; }
+
         /* ── Aktuelles ── */
         .aktuelles { background: var(--cream); }
 
@@ -1140,9 +1179,12 @@
         }
 
         /* ── Responsive ── */
-        @media (max-width: 900px) {
+        @media (max-width: 1240px) {
             .nav-links { display: none; }
             .hamburger { display: flex; }
+        }
+
+        @media (max-width: 900px) {
 
             .hero-inner {
                 grid-template-columns: 1fr;
@@ -1169,6 +1211,78 @@
             .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
         }
     </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Für wen ist die Praxis da?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unsere Praxis hat einen frauenmedizinischen Schwerpunkt. Wir begleiten Frauen mit Übergewicht und Adipositas, mit Lipödem oder Lymphödem, vor und nach plastisch-chirurgischen Eingriffen wie einer Liposuktion sowie Frauen, die nach einer Krebserkrankung ihr Gewicht und ihren Stoffwechsel gezielt angehen möchten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ich bin gesetzlich versichert. Kann ich trotzdem zu Ihnen kommen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Als Privatpraxis rechnen wir nach der Gebührenordnung für Ärzte (GOÄ) ab. Gesetzlich Versicherte sind als Selbstzahlerinnen herzlich willkommen. Bei privat Versicherten und Beihilfeberechtigten richtet sich die Erstattung nach dem jeweiligen Tarif. Gern beantworten wir Ihre Fragen zu den Kosten vorab."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie läuft das Erstgespräch ab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Im Erstgespräch nehmen wir uns Zeit für Ihre Krankengeschichte, Ihre bisherigen Erfahrungen und Ihre Ziele. Auf dieser Grundlage besprechen wir, welche Diagnostik sinnvoll ist, und entwickeln gemeinsam Ihren persönlichen Therapieplan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was sollte ich zum ersten Termin mitbringen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hilfreich sind aktuelle Befunde und Laborwerte, Arztbriefe, eine Liste Ihrer Medikamente sowie gegebenenfalls Unterlagen zu früheren Behandlungen oder Operationen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bieten Sie auch eine medikamentöse Therapie an?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wenn es medizinisch sinnvoll ist, kann eine leitliniengerechte medikamentöse Therapie Teil Ihres Behandlungsplans sein – immer eingebettet in Ernährung, Bewegung und ärztliche Begleitung. Ob sie für Sie infrage kommt, klären wir im persönlichen Gespräch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muss ich alle Angebote der Methode wahrnehmen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Ihr Plan richtet sich nach Ihrer Situation und Ihren Wünschen. Gemeinsam entscheiden wir, welche Bausteine – Ernährungsberatung, Training oder Angebote zur inneren Balance – für Sie sinnvoll sind."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie lange dauert die Begleitung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das ist individuell verschieden. Nachhaltige Veränderung braucht Zeit, deshalb begleiten wir Sie nicht nur in der aktiven Phase, sondern auf Wunsch auch danach, damit das Erreichte bleibt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie vereinbare ich einen Termin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schreiben Sie uns eine E-Mail an info@praxislenahein.de oder eine Nachricht über WhatsApp. Wir melden uns zeitnah bei Ihnen zurück. Bitte senden Sie über WhatsApp keine Gesundheitsdaten oder Befunde."
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body>
 
@@ -1184,6 +1298,7 @@
                 <a href="#ablauf">Ablauf</a>
                 <a href="#aktuelles">Aktuelles</a>
                 <a href="#stimmen">Erfahrungen</a>
+                <a href="#faq">FAQ</a>
                 <a href="#kontakt" class="nav-cta">Termin anfragen</a>
             </div>
             <button class="hamburger" onclick="toggleMenu()" aria-label="Menü">
@@ -1202,6 +1317,7 @@
         <a href="#ablauf" onclick="toggleMenu()">Ablauf</a>
         <a href="#aktuelles" onclick="toggleMenu()">Aktuelles</a>
         <a href="#stimmen" onclick="toggleMenu()">Erfahrungen</a>
+        <a href="#faq" onclick="toggleMenu()">FAQ</a>
         <a href="#kontakt" onclick="toggleMenu()">Termin anfragen</a>
     </div>
 
@@ -1528,6 +1644,48 @@
                 </figure>
             </div>
             <p class="stimmen-hinweis">Rückmeldungen von Patientinnen, die uns persönlich erreicht haben. Veröffentlicht mit ihrer Einwilligung, teilweise gekürzt.</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="section-inner">
+            <span class="section-label fade-up">FAQ</span>
+            <h2 class="section-title fade-up">Häufige Fragen</h2>
+            <div class="faq-list">
+                <details class="faq-item fade-up">
+                    <summary>Für wen ist die Praxis da?</summary>
+                    <p>Unsere Praxis hat einen frauenmedizinischen Schwerpunkt. Wir begleiten Frauen mit Übergewicht und Adipositas, mit Lipödem oder Lymphödem, vor und nach plastisch-chirurgischen Eingriffen wie einer Liposuktion sowie Frauen, die nach einer Krebserkrankung ihr Gewicht und ihren Stoffwechsel gezielt angehen möchten.</p>
+                </details>
+                <details class="faq-item fade-up">
+                    <summary>Ich bin gesetzlich versichert. Kann ich trotzdem zu Ihnen kommen?</summary>
+                    <p>Ja. Als Privatpraxis rechnen wir nach der Gebührenordnung für Ärzte (GOÄ) ab. Gesetzlich Versicherte sind als Selbstzahlerinnen herzlich willkommen. Bei privat Versicherten und Beihilfeberechtigten richtet sich die Erstattung nach dem jeweiligen Tarif. Gern beantworten wir Ihre Fragen zu den Kosten vorab.</p>
+                </details>
+                <details class="faq-item fade-up">
+                    <summary>Wie läuft das Erstgespräch ab?</summary>
+                    <p>Im Erstgespräch nehmen wir uns Zeit für Ihre Krankengeschichte, Ihre bisherigen Erfahrungen und Ihre Ziele. Auf dieser Grundlage besprechen wir, welche Diagnostik sinnvoll ist, und entwickeln gemeinsam Ihren persönlichen Therapieplan.</p>
+                </details>
+                <details class="faq-item fade-up">
+                    <summary>Was sollte ich zum ersten Termin mitbringen?</summary>
+                    <p>Hilfreich sind aktuelle Befunde und Laborwerte, Arztbriefe, eine Liste Ihrer Medikamente sowie gegebenenfalls Unterlagen zu früheren Behandlungen oder Operationen.</p>
+                </details>
+                <details class="faq-item fade-up">
+                    <summary>Bieten Sie auch eine medikamentöse Therapie an?</summary>
+                    <p>Wenn es medizinisch sinnvoll ist, kann eine leitliniengerechte medikamentöse Therapie Teil Ihres Behandlungsplans sein – immer eingebettet in Ernährung, Bewegung und ärztliche Begleitung. Ob sie für Sie infrage kommt, klären wir im persönlichen Gespräch.</p>
+                </details>
+                <details class="faq-item fade-up">
+                    <summary>Muss ich alle Angebote der Methode wahrnehmen?</summary>
+                    <p>Nein. Ihr Plan richtet sich nach Ihrer Situation und Ihren Wünschen. Gemeinsam entscheiden wir, welche Bausteine – Ernährungsberatung, Training oder Angebote zur inneren Balance – für Sie sinnvoll sind.</p>
+                </details>
+                <details class="faq-item fade-up">
+                    <summary>Wie lange dauert die Begleitung?</summary>
+                    <p>Das ist individuell verschieden. Nachhaltige Veränderung braucht Zeit, deshalb begleiten wir Sie nicht nur in der aktiven Phase, sondern auf Wunsch auch danach, damit das Erreichte bleibt.</p>
+                </details>
+                <details class="faq-item fade-up">
+                    <summary>Wie vereinbare ich einen Termin?</summary>
+                    <p>Schreiben Sie uns eine E-Mail an <a href="mailto:info@praxislenahein.de">info@praxislenahein.de</a> oder eine Nachricht über WhatsApp. Wir melden uns zeitnah bei Ihnen zurück. Bitte senden Sie über WhatsApp keine Gesundheitsdaten oder Befunde.</p>
+                </details>
+            </div>
         </div>
     </section>
 
