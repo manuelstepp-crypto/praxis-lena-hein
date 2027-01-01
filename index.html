@@ -951,16 +951,20 @@
 
         .aktuelles-card-header {
             display: flex;
-            justify-content: space-between;
+            flex-direction: column;
             align-items: flex-start;
-            gap: 1rem;
+            gap: 0.6rem;
         }
+
+        .aktuelles-card-header .aktuelles-badge { order: -1; }
 
         .aktuelles-date {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1rem;
-            color: var(--deep-taupe);
-            font-style: italic;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--soft-black);
+            line-height: 1.3;
+            font-variant-numeric: lining-nums;
         }
 
         .aktuelles-badge {
@@ -984,8 +988,8 @@
         }
 
         .aktuelles-card p {
-            font-size: 0.92rem;
-            color: var(--text-light);
+            font-size: 0.95rem;
+            color: var(--text);
             line-height: 1.7;
         }
 
@@ -997,18 +1001,23 @@
             margin-top: auto;
         }
 
+        .aktuelles-meta { gap: 0.75rem; }
+
         .aktuelles-meta-item {
             display: flex;
-            align-items: flex-start;
-            gap: 0.6rem;
-            font-size: 0.88rem;
-            color: var(--text-light);
+            flex-direction: column;
+            gap: 0.15rem;
+            font-size: 0.92rem;
+            color: var(--text);
+            line-height: 1.55;
         }
 
         .aktuelles-meta-label {
+            font-size: 0.72rem;
             font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
             color: var(--deep-taupe);
-            min-width: 4rem;
         }
 
         .aktuelles-meta a {
@@ -1019,6 +1028,17 @@
         }
 
         .aktuelles-meta a:hover { border-color: var(--soft-black); }
+
+        .aktuelles-card--hinweis { border-color: var(--taupe); }
+
+        .aktuelles-card p.aktuelles-hinweis {
+            background: var(--accent-pale);
+            color: var(--soft-black);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+            padding: 0.6rem 0.9rem;
+            font-size: 0.88rem;
+        }
 
         /* ── CTA ── */
         .cta-section {
@@ -1593,13 +1613,14 @@
             <h2 class="section-title fade-up">Aktuelles aus der Praxis<br>für unsere Patientinnen</h2>
             <div class="aktuelles-grid">
 
-                <div class="aktuelles-card fade-up">
+                <div class="aktuelles-card aktuelles-card--hinweis fade-up">
                     <div class="aktuelles-card-header">
-                        <span class="aktuelles-date">Ab Januar 2027</span>
+                        <span class="aktuelles-date">Sonntag, 10.01.2027 · 11:30 Uhr</span>
                         <span class="aktuelles-badge">Veranstaltung</span>
                     </div>
                     <h3>Metabolic Priming by Lena Hein</h3>
-                    <p>Metabolic Priming startet wieder ab <strong>Januar 2027</strong>. Voraussichtlicher Trainingsstart ist der <strong>10. Januar 2027</strong>.</p>
+                    <p class="aktuelles-hinweis">Achtung, geänderte Uhrzeit: Diesmal beginnen wir um <strong>11:30 Uhr</strong>.</p>
+                    <p>Ganzheitliches Training unter GLP-1-Therapie und im Rahmen einer Gewichtsreduktion – präsentiert durch Patric Hahn.</p>
                     <div class="aktuelles-meta">
                         <div class="aktuelles-meta-item">
                             <span class="aktuelles-meta-label">Durchgeführt von</span>
@@ -1618,12 +1639,91 @@
 
                 <div class="aktuelles-card fade-up">
                     <div class="aktuelles-card-header">
-                        <span class="aktuelles-date">28.12.2026 – 03.01.2027</span>
-                        <span class="aktuelles-badge">Praxisinfo</span>
+                        <span class="aktuelles-date">Montag, 11.01.2027 · 18:00 Uhr</span>
+                        <span class="aktuelles-badge">Kurs</span>
                     </div>
-                    <h3>Weihnachtspause</h3>
-                    <p>Unsere Praxis ist über die Feiertage vom <strong>28.12.2026 bis einschließlich 03.01.2027</strong> geschlossen.</p>
-                    <p>Bitte denken Sie in diesem Zeitraum an Ihre Rezeptanforderungen. Ab dem <strong>04.01.2027</strong> können wieder Termine gebucht werden.</p>
+                    <h3>Metabolic Core by Lena Hein</h3>
+                    <p>Gezieltes Training für eine starke Körpermitte: Die Kräftigung der tiefen Rumpf- und Haltemuskulatur schenkt Stabilität und eine aufrechte Haltung – und begleitet Sie auf Ihrem Weg zu neuer Leichtigkeit.</p>
+                    <p class="aktuelles-hinweis">Bitte bequeme Kleidung und eine Yogamatte mitbringen.</p>
+                    <div class="aktuelles-meta">
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Durchgeführt von</span>
+                            <span>Jonathan</span>
+                        </div>
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Ort</span>
+                            <span>Praxis Lena Hein, Große Friedbergerstraße 44-46, 60313 Frankfurt (4. OG)</span>
+                        </div>
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Anmeldung</span>
+                            <a href="mailto:info@praxislenahein.de">info@praxislenahein.de</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="aktuelles-card fade-up">
+                    <div class="aktuelles-card-header">
+                        <span class="aktuelles-date">Montag, 11.01.2027 · 19:00 Uhr</span>
+                        <span class="aktuelles-badge">Kurs</span>
+                    </div>
+                    <h3>Metabolic Breathing by Lena Hein</h3>
+                    <p>Bewusste Atemarbeit, Körperwahrnehmung und Nervensystem-Regulation: Metabolic Breathing lädt Sie ein, aus dem Alltag auszusteigen, zur Ruhe zu kommen und neue Kraft zu schöpfen.</p>
+                    <div class="aktuelles-meta">
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Durchgeführt von</span>
+                            <span>Angelo Lindenfeld (<a href="https://www.innerhabits.de" target="_blank" rel="noopener">INNER HĀBITS</a>)</span>
+                        </div>
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Ort</span>
+                            <span>Praxis Lena Hein, Große Friedbergerstraße 44-46, 60313 Frankfurt (4. OG)</span>
+                        </div>
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Anmeldung</span>
+                            <a href="mailto:info@praxislenahein.de">info@praxislenahein.de</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="aktuelles-card fade-up">
+                    <div class="aktuelles-card-header">
+                        <span class="aktuelles-date">Sonntag, 24.01.2027 · 10:00 Uhr</span>
+                        <span class="aktuelles-badge">Veranstaltung</span>
+                    </div>
+                    <h3>Metabolic Priming by Lena Hein</h3>
+                    <p>Ganzheitliches Training unter GLP-1-Therapie und im Rahmen einer Gewichtsreduktion – präsentiert durch Patric Hahn.</p>
+                    <div class="aktuelles-meta">
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Durchgeführt von</span>
+                            <span>Patric Hahn</span>
+                        </div>
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Ort</span>
+                            <span>Räume der „Selbstverteidigung Frankfurt", Bleichstraße 46, 60313 Frankfurt (Klingel an der Außentür)</span>
+                        </div>
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Anmeldung</span>
+                            <a href="mailto:info@praxislenahein.de">info@praxislenahein.de</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="aktuelles-card fade-up">
+                    <div class="aktuelles-card-header">
+                        <span class="aktuelles-date">Ab Februar 2027</span>
+                        <span class="aktuelles-badge">Ausblick</span>
+                    </div>
+                    <h3>Metabolic Flow by Lena Hein</h3>
+                    <p>Yoga für Menschen mit Adipositas, Mehrgewicht, Lipödem und Lymphödem: sanft, achtsam und ganz an Ihren Körper angepasst. Die Termine geben wir in Kürze bekannt.</p>
+                    <div class="aktuelles-meta">
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Durchgeführt von</span>
+                            <span>Fabiola</span>
+                        </div>
+                        <div class="aktuelles-meta-item">
+                            <span class="aktuelles-meta-label">Ort</span>
+                            <span>Praxis Lena Hein, Große Friedbergerstraße 44-46, 60313 Frankfurt (4. OG)</span>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="aktuelles-card fade-up">
