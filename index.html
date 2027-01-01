@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO: Titel & Beschreibung -->
-    <title>Lena Hein – Ärztin für Adipositas & Lipödem in Frankfurt | Frauenmedizin für Stoffwechsel</title>
+    <title>Lena Hein – Ärztin für Adipositas bei Frauen, auch bei Lipödem &amp; Lymphödem | Frankfurt</title>
     <meta name="description" content="Privatpraxis Lena Hein in Frankfurt am Main: Fachärztin für Allgemeine Chirurgie und Lymphologin mit frauenmedizinischem Schwerpunkt. Ganzheitliche Behandlung von Adipositas und Lipödem sowie prä- und postoperative Begleitung bei Liposuktion.">
     <meta name="keywords" content="Lena Hein, Adipositas Frankfurt, Lipödem Frankfurt, Frauenmedizin Frankfurt, Lymphologie Frankfurt, Liposuktion Begleitung Frankfurt, Adipositas Ärztin Frankfurt, Lipödem Expertin Rhein-Main, Gewichtsabnahme Frankfurt, Fachärztin Chirurgie Frankfurt">
     <meta name="author" content="Nathalena Hein">
@@ -234,7 +234,7 @@
 
         .hero h1 {
             font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+            font-size: clamp(2.2rem, 3.4vw, 3.2rem);
             font-weight: 400;
             line-height: 1.15;
             color: var(--soft-black);
@@ -242,9 +242,21 @@
             letter-spacing: 0.01em;
         }
 
+        .hero h1 .h1-line { white-space: nowrap; }
+        @media (max-width: 480px) { .hero h1 .h1-line { white-space: normal; } }
+
         .hero h1 em {
             font-style: italic;
             color: var(--deep-taupe);
+        }
+
+        .hero-sub {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.35rem;
+            color: var(--soft-black);
+            line-height: 1.4;
+            margin: -0.5rem 0 1.5rem;
+            max-width: 500px;
         }
 
         .hero-text {
@@ -517,9 +529,10 @@
             top: 1.5rem;
             right: 1.5rem;
             font-family: 'Cormorant Garamond', serif;
-            font-size: 3rem;
-            font-weight: 600;
-            color: rgba(185, 132, 106, 0.06);
+            font-size: 2.6rem;
+            font-weight: 500;
+            color: var(--accent);
+            opacity: 0.7;
             line-height: 1;
         }
 
@@ -528,14 +541,31 @@
 
         .about-grid {
             display: grid;
-            grid-template-columns: 1fr 1.2fr;
-            gap: 5rem;
-            align-items: center;
+            grid-template-columns: 1fr;
+            gap: 3.5rem;
+            align-items: start;
             margin-top: 3.5rem;
         }
 
         .about-image-area {
             position: relative;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            align-items: start;
+        }
+        .about-image-area .about-credentials { grid-column: 1 / -1; grid-row: 2; margin-top: 0.5rem; justify-content: center; }
+        .about-image-area .about-image-box--second { grid-column: 2; grid-row: 1; margin-top: 0; aspect-ratio: 4/5; }
+        .about-text { column-count: 2; column-gap: 4rem; }
+        .about-text .about-qualifications, .about-text .about-memberships { break-inside: avoid; }
+        .about-text > p:first-child { margin-top: 0; }
+        @media (max-width: 900px) {
+            .about-text { column-count: 1; }
+        }
+        @media (max-width: 600px) {
+            .about-image-area { grid-template-columns: 1fr; }
+            .about-image-area .about-image-box--second { grid-column: 1; grid-row: auto; }
+            .about-image-area .about-credentials { grid-row: auto; justify-content: flex-start; }
         }
 
         .about-image-box {
@@ -1018,6 +1048,14 @@
             font-size: 0.95rem;
             color: var(--text);
             line-height: 1.7;
+            margin-bottom: 0.75rem;
+        }
+
+        .aktuelles-card p, .aktuelles-card h3, .team-cv, .faq-item p, .mem-step p, .mem-pillar p, .mem-offer span, .service-card p {
+            -webkit-hyphens: auto;
+            hyphens: auto;
+            hyphenate-limit-chars: 12 5 5;
+            overflow-wrap: break-word;
         }
 
         .aktuelles-meta {
@@ -1241,7 +1279,7 @@
                 padding-top: 7rem;
             }
 
-            .hero-text { max-width: none; }
+            .hero-text, .hero-sub { max-width: none; }
             .hero-actions { justify-content: center; }
             .hero-image { order: -1; }
             .hero-image-wrapper { max-width: 300px; margin: 0 auto; }
@@ -1392,7 +1430,8 @@
         <div class="hero-inner">
             <div class="hero-content">
                 <div class="hero-badge">Fachärztinpraxis in Frankfurt</div>
-                <h1>Adipositas & Lipödem – <em>von Frau zu Frau</em></h1>
+                <h1><span class="h1-line">Adipositas &amp; Stoffwechsel</span><br><em>von Frau zu Frau</em></h1>
+                <p class="hero-sub">Auch bei Lipödem und Lymphödem – vor und nach einer Liposuktion.</p>
                 <p class="hero-text">In der Privatpraxis Lena Hein begleiten wir Sie auf Ihrem Weg zu neuer Leichtigkeit. Wir beraten Sie ergebnisoffen zu allen modernen Therapieoptionen und integrieren Ihre Behandlung in ein einzigartiges, ganzheitliches Konzept. Ob konservativ oder chirurgisch: wir vereinen medizinische Präzision mit einem multimodalen Ansatz, der genau auf Ihre Bedürfnisse als Frau zugeschnitten ist. Evidenzbasiert. Individuell. Einzigartig im Rhein-Main-Gebiet.</p>
                 <div class="hero-actions">
                     <a href="mailto:info@praxislenahein.de" class="btn-primary">
@@ -1654,7 +1693,7 @@
                     </div>
                     <div class="team-info">
                         <p class="team-title">Säule der Metabolic Excellence Method</p>
-                        <h3 class="team-name">Metabolic Calming by Lena Hein</h3>
+                        <h3 class="team-name">Metabolic Calming by Lena&nbsp;Hein</h3>
                         <p class="team-motto">Zwischen Mond und Sonne – Ruhe finden, um Kraft zu schöpfen.</p>
                         <p class="team-cv">The Metabolic Excellence Method by Lena Hein ist ein multimodales Programm zur Gewichtsreduktion für Frauen. Ihr Fundament bilden Lebensstiländerung, Patientinnenschulung und die Förderung der Patientinnenautonomie. Darauf ruhen vier Säulen: <strong>Metabolic Medicine</strong>, <strong>Metabolic Nutrition</strong>, <strong>Metabolic Movement</strong> und <strong>Metabolic Calming</strong>. Während Ernährung und Bewegung den Körper stärken, widmet sich Metabolic Calming der inneren Balance – einem oft unterschätzten Baustein jeder nachhaltigen Veränderung.</p>
                         <p class="team-cv" style="margin-top:0.75rem;">Metabolic Calming verfolgt einen ganzheitlichen Therapieansatz: Achtsame Atemarbeit (Breathwork) zur Verbesserung der Schlafhygiene und zur Regulation des Stresshormons Cortisol sowie ein speziell konzipiertes Yoga-Angebot für Frauen mit Adipositas und lymphologischen Erkrankungen können dazu beitragen, das Nervensystem zur Ruhe kommen zu lassen und Sie auf Ihrem Weg wirkungsvoll zu unterstützen.</p>
@@ -1685,7 +1724,7 @@
                         <span class="aktuelles-date">Sonntag, 10.01.2027 · 11:30 Uhr</span>
                         <span class="aktuelles-badge">Veranstaltung</span>
                     </div>
-                    <h3>Metabolic Priming by Lena Hein</h3>
+                    <h3>Metabolic Priming by Lena&nbsp;Hein</h3>
                     <p class="aktuelles-hinweis">Achtung, geänderte Uhrzeit: Diesmal beginnen wir um <strong>11:30 Uhr</strong>.</p>
                     <p>Ganzheitliches Training im Rahmen einer Gewichtsreduktion, auch unter medikamentöser Therapie – präsentiert durch Patric Hahn.</p>
                     <div class="aktuelles-meta">
@@ -1709,7 +1748,7 @@
                         <span class="aktuelles-date">Montag, 11.01.2027 · 18:00 Uhr</span>
                         <span class="aktuelles-badge">Kurs</span>
                     </div>
-                    <h3>Metabolic Core by Lena Hein</h3>
+                    <h3>Metabolic Core by Lena&nbsp;Hein</h3>
                     <p>Gezieltes Training für eine starke Körpermitte: <strong>Beckenbodentraining</strong> und das <strong>Training der tiefen Rücken- und Bauchmuskulatur</strong> schenken Stabilität, Halt und eine aufrechte Haltung – und begleiten Sie auf Ihrem Weg zu neuer Leichtigkeit.</p>
                     <p class="aktuelles-hinweis">Bitte bequeme Kleidung und eine Yogamatte mitbringen.</p>
                     <div class="aktuelles-meta">
@@ -1733,7 +1772,7 @@
                         <span class="aktuelles-date">Montag, 11.01.2027 · 19:00 Uhr</span>
                         <span class="aktuelles-badge">Kurs</span>
                     </div>
-                    <h3>Metabolic Breathing by Lena Hein</h3>
+                    <h3>Metabolic Breathing by Lena&nbsp;Hein</h3>
                     <p>Bewusste Atemarbeit, Körperwahrnehmung und Nervensystem-Regulation: Metabolic Breathing lädt Sie ein, aus dem Alltag auszusteigen, zur Ruhe zu kommen und neue Kraft zu schöpfen.</p>
                     <div class="aktuelles-meta">
                         <div class="aktuelles-meta-item">
@@ -1756,7 +1795,7 @@
                         <span class="aktuelles-date">Sonntag, 24.01.2027 · 10:00 Uhr</span>
                         <span class="aktuelles-badge">Veranstaltung</span>
                     </div>
-                    <h3>Metabolic Priming by Lena Hein</h3>
+                    <h3>Metabolic Priming by Lena&nbsp;Hein</h3>
                     <p>Ganzheitliches Training im Rahmen einer Gewichtsreduktion, auch unter medikamentöser Therapie – präsentiert durch Patric Hahn.</p>
                     <div class="aktuelles-meta">
                         <div class="aktuelles-meta-item">
@@ -1779,7 +1818,7 @@
                         <span class="aktuelles-date">Ab Februar 2027</span>
                         <span class="aktuelles-badge">Ausblick</span>
                     </div>
-                    <h3>Metabolic Flow by Lena Hein</h3>
+                    <h3>Metabolic Flow by Lena&nbsp;Hein</h3>
                     <p>Yoga für Frauen mit Adipositas, Mehrgewicht, Lipödem und Lymphödem: sanft, achtsam und ganz an Ihren Körper angepasst. Die Termine geben wir in Kürze bekannt.</p>
                     <div class="aktuelles-meta">
                         <div class="aktuelles-meta-item">
@@ -1798,7 +1837,7 @@
                         <span class="aktuelles-date">Seit Januar 2027</span>
                         <span class="aktuelles-badge">Neu</span>
                     </div>
-                    <h3>The Metabolic Excellence Method by Lena Hein</h3>
+                    <h3>The Metabolic Excellence Method by Lena&nbsp;Hein</h3>
                     <p>Jede Gewichtsabnahme ist eine ganz persönliche Reise – und keine, die man allein gehen sollte. Mit <strong>The Metabolic Excellence Method</strong> haben wir im <strong>Januar 2027</strong> ein neues Kapitel aufgeschlagen.</p>
                     <p>Ein sorgfältig kuratiertes Programm aus inspirierenden Workshops, fundierten Kursen und besonderen Events begleitet Sie auf Ihrem Weg: medizinisch durchdacht, ganzheitlich gedacht und mit viel Herz gestaltet – damit aus jedem Schritt ein nachhaltiger Fortschritt wird.</p>
                     <p>Wir freuen uns von Herzen auf die gemeinsame Reise mit Ihnen.</p>
